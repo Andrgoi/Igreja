@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sta - Zentrum München</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        /* Importando fontes */
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400&display=swap');
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000; /* Fundo padrão caso a imagem demore a carregar */
+        }
+
+        
+        /* MENU HORIZONTAL */
+        nav {
+            background-color: rgb(0, 0, 0);
+            padding: 0.1rem 0;
+            width: 100%;
+            position: fixed; /* Mantém o menu no topo */
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* LOGO SEM FUNDO QUADRADO */
+        .logo-menu img {
+            height: clamp(80px, 8vh, 75px);
+            width: auto; 
+            background: transparent;
+            transition: transform 0.3s ease;
+            /* O filtro abaixo dá destaque ao logo verde no fundo preto */
+            filter: drop-shadow(0px 0px 8px rgba(0, 0, 0,)); 
+        }
+
+        .logo-menu img:hover {
+            transform: scale(1.08);
+        }
+
+        /* CONTEÚDO PRINCIPAL */
+        .container {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.5)), url("fachada.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px; 
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3rem, 10vw, 6rem);
+            margin-bottom: 0;
+            font-weight: normal;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.8);
+        }
+
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .divider {
+            width: 40%;
+            max-width: 400px;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.4);
+            margin: 20px 0;
+        }
+
+        .info {
+            font-size: clamp(0.8rem, 2vw, 1.2rem);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 300;
+            padding: 10px 20px;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: #0000003c;
+            border-top: 4px solid #1e3d2b; 
+            padding: 3rem 0;
+            width: 100%;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: #888;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            border-bottom: 1px solid transparent;
+        }
+
+        .footer-links a:hover {
+            color: whitesmoke;
+        }
+
+        .footer-copy {
+            text-align: center;
+            font-size: 0.75rem;
+            color: whitesmoke;
+            letter-spacing: 1px;
+        }
+
+        /* Ajustes para telas pequenas */
+        @media (max-width: 600px) {
+            .divider { width: 70%; }
+            nav { padding: 0.5rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li class="logo-menu">
+                <a href="index.html">
+                    <img src="logo.png" alt="SDA Zentrum München Logo">
+                </a>
+            </li> 
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Willkommen</h1>
+        <div class="divider"></div>
+        <p class="info">09:00 UHR BIBELGESPRÄCH &nbsp; | &nbsp; 10:00 UHR GOTTESDIENST</p>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+    <a href="https://www.google.com/maps/search/?api=1&query=Adventgemeinde+München-Isartal+Isartalstraße+40+80469+München" target="_blank">Adresse</a>
+</div>
+            <div class="footer-copy">
+                &copy; 2026 Sta Zentrum München - Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
